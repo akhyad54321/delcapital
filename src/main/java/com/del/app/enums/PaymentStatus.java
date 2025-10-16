@@ -1,0 +1,23 @@
+package com.del.app.enums;
+
+public enum PaymentStatus {
+
+
+    SUSPENSE,
+    PAYMENT_GATEWAY_MATCH,
+    ORIGINAL_LENDER_SETTLEMENT_MATCH,
+    MANUAL_MATCH,
+    PAYMENT_DIRECT_TRANSFER_MATCH,
+    LEDGER_TRANSFER,
+
+    CONFIRMED,
+    EXCLUDED,
+    ADJUSTED,
+    SUSPICIOUS,
+    NON_SUSPICIOUS,
+    CHANGED,
+    RESTORED,
+    INCLUDED
+
+
+}

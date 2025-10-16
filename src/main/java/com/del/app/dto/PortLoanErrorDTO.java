@@ -1,0 +1,110 @@
+package com.del.app.dto;
+
+import com.del.app.entity.ErrorReasons;
+import lombok.AccessLevel;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.experimental.FieldDefaults;
+
+import java.util.List;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE)
+public class PortLoanErrorDTO {
+    Long id;
+    Long portfolioDetailsId;
+    String portfolioName;
+    String portfolioNumber;
+    //excel records
+    String delId;
+    String lenderId;
+    String gender;
+    String dateOfLoanDisbursal;
+    String initialLoanAmount;
+    String principalOutstanding;
+    String amountOutstandingOnDate;
+    String dateOfLastPayment;
+    String zipcode;
+    String loanSanctionDate;
+    String borrowersName;
+    String addressKycDocument;
+    String emailId;
+    String phoneNumberAtTimeOfDisbursal;
+    String loanTenure;
+    String loanInterest;
+    String bankAccountDetailsOfLoan;
+    String amountDisbursedToLoanAccount;
+    String utrNumberForPayment;
+    String interestValue;
+    String penalInterestValue;
+    String dpd;
+    String noOfPayments;
+    String amount;
+    String modeOfPayment;
+    String neftOrUpiDetails;
+    String currentPostalAddress;
+    String currentPhoneNumber;
+    String numberOfEmiPaid;
+    String loanDocument;
+    String loanDocumentMail;
+    String bureauReportingByOriginalLender;
+    String purposeOfLoan;
+    String familyIncome;
+    String restructured; //DD
+    String ifRestructuredOriginalLoanDetails;
+    String anyLegalAction;
+    String dateOfBirth;
+    String aadhaarNumber;
+    String panCardNumber;
+    String drivingLicenceNumber;
+    String passportNumber;
+    String votersIdNumber;
+    String lastPaymentAmount;
+    String borrowerKycNumber;
+    String bankAccountNumber;
+    String bankIfsc;
+    String branchAddress;
+    String nocSent;
+    String nocSentDate;
+    String loanStatus;
+    String amountRecoveredByLender;
+    List<ErrorReasons> errorReasons;
+    Long portJobDetailsId;
+    /*New Columns*/
+    String emailId2;
+    String officePhoneNumber;
+    String otherNumber;
+    String zipcode2;
+    String kycDocs;
+    String drivingLicenseIssueDate;
+    String drivingLicenseExpiryDate;
+    String passportIssueDate;
+    String passportExpiryDate;
+    String rationCardNumber;
+    String otherOvd;
+    String loanPurchasedIntimationToBorrower;
+    String principalOutstandingOnTakeoverDate;
+    String totalOutstandingOnTakeoverDate;
+    String dateOfLastPaymentOnTakeoverDate;
+    String interestAmountOnTakeoverDate;
+    String penalInterestAmountOnTakeoverDate;
+    String emiAmount;
+    String paymentFrequency;
+    String dpdOnTakeoverDate;
+    String occupationTypeOfBorrower;
+    String incomeFreq;
+    String ownershipIndicator;
+    String noOfPaymentsDone;
+    String accountClosedSettledDate;
+    String bureauScore;
+    String internalScore;
+    String dateOfEachPayment;
+    String amountOfEachPayment;
+    String statementOfAccount;
+    String processNote;
+    String loanTaken;
+    String excessPayment;
+}

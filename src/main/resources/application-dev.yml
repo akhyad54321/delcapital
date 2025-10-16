@@ -1,0 +1,134 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /delcap
+custom:
+  security:
+    username: delcapital
+    password: delcapital@2023
+spring:
+  jackson:
+    time-zone: Asia/Kolkata
+  servlet:
+    multipart:
+      max-file-size: 209715200
+      max-request-size: 1258291200
+  active-mq:
+    broker-url: tcp://localhost:61616
+    packages:
+      trust-all: false
+      trusted: com.del.app
+    pool:
+      block-if-full: true
+      block-if-full-timeout: -1
+      enabled: false
+      idle-timeout: 30000
+      max-connections: 1
+      time-between-expiration-check: -1
+      use-anonymous-producers: true
+  jms:
+    listener:
+      concurrency: 1
+      max-concurrency: 1
+    template:
+      delivery-mode: non_persistent
+  mvc:
+    pathmatch:
+      matching-strategy: ANT_PATH_MATCHER
+  datasource:
+    driverClassName: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/del_capital
+    username: postgres
+    password: Delc@p!t@l@1727
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: false
+      properties:
+        hibernate:
+          ddl-auto: none
+          format_sql: false
+          dialect: org.hibernate.dialect.PostgreSQLDialect
+      hikari:
+        maximumPoolSize: 5
+        connection-timeout: 5000
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: test.delcapital@gmail.com
+    password: ttnhivsrfeozbzzk
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+  main:
+    allow-circular-references: true
+  flyway:
+    enabled: false
+    user: root
+    password: root
+    url: jdbc:mysql://localhost:3306/del_capital_new
+    schemas:
+      - del_capital
+    out-of-order: false
+    baseline-on-migrate: false
+  thymeleaf:
+    enabled: true
+    prefix: classpath:/templates/
+    suffix: .html
+    check-template-location: false
+logging:
+  level:
+    root: INFO
+
+delcapital:
+  jwt:
+    secret-key: "9y$B&E)H@McQeThWmZq4t7w!z%C*F-JaNdRgUjXn2r5u8x/A?D(G+KbPeShVmYp3"
+    expiry-time: 60000000
+    refresh-expiry-time: 60000000
+  document-path:
+    base-path: "/home/neosoft/delcapital/backend/documents/"
+    menu-icon: "/static/"
+    loan-docs: "loan-docs/"
+    request-queues-docs: "request-and-queues/"
+    my-task-docs: "my-task/"
+    portfolio-upload-docs: "upload-docs/portfolio/"
+    file-link-upload-docs: "upload-docs/portfolio/file-links/"
+    payment-gateway-upload-docs: "upload-docs/payments/payment-gateway/"
+    payment-original-lender-upload-docs: "upload-docs/payments/original-lender/"
+    account-statement-upload-docs: "upload-docs/payments/account-statement/"
+    cibil-docs: "bureau-report/"
+  otp:
+    otp-length: 6
+    otp-expiry: 180000
+    no-of-attempt: 3
+    otp-resend: 30000
+    wrong-otp-attempt: 3
+    block-time: 180000
+    exotel:
+      url: "https://c56b3f5f7d93c884d417ba8bf74a55e9d68d6d270357d322:bb63b4e7c966226c9e0ab5a0056fcab62ff667c7a3030b84@api.in.exotel.com/v1/Accounts/delcapital1m/Sms/send.json?"
+      api-key: "c56b3f5f7d93c884d417ba8bf74a55e9d68d6d270357d322"
+      api-token: "bb63b4e7c966226c9e0ab5a0056fcab62ff667c7a3030b84"
+      connect-timeout: 10000
+      read-timeout: 10000
+      outgoing-number: "02241499978"
+  queue:
+    tracker-queue: tracker-queue
+    upload-new-portfolio-queue: upload-new-portfolio-queue
+    upload-existing-portfolio-queue: upload-existing-portfolio-queue
+    upload-additional-portfolio-queue: upload-additional-portfolio-queue
+    upload-payment-direct-transfer-record-queue: upload-payment-direct-transfer-record-queue
+    upload-original-lender-settlement-record-queue: upload-original-lender-settlement-record-queue
+    upload-payment-gateway-record-queue: upload-payment-gateway-record-queue
+    upload-account-statement-record-queue: upload-account-statement-record-queue
+    notification-queue: notification-queue
+    upload-cibil-report-record-queue: upload-cibil-report-record-queue
+    upload-file-links-queue: upload-file-links-queue
+    assign-all-port-loans-queue: assign-all-port-loans-queue
+    save-new-portfolio-queue: save-new-portfolio-queue
+    update-portfolio-cache: update-portfolio-cache
+  del-loans:
+    original-lender: "DELCAPITAL"
